@@ -5,6 +5,7 @@
 <p align="center">
   <em>Tra cứu từ điển Anh - Việt.</em>
 </p>
+
 ## Mục lục
 1. 
 2. 
@@ -20,4 +21,5 @@
 | Trần Tuỳ Phong | 257460112016 |
 | Nguyễn Nhật Quang | 257460112018 |
 | Trần Bảo Trung | 257460112026 |
-## **6. Tải liệu tham khảo
+
+## **6. Tài liệu tham khảo**
